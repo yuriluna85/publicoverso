@@ -30985,3 +30985,172 @@
 [2026-12-30 01:48:09]   Resultados: 0
 [2026-12-30 01:48:11] === Radar concluído. 0 novos editais adicionados. Total: 427. ===
 [2026-12-30 01:48:11] Revise os editais com status "Em Analise" e altere para "Inscrições Abertas" apos verificacao manual.
+[2026-12-30 19:09:22] === Iniciando mineracao de histórias ===
+[2026-12-30 19:09:22] Registros existentes no JSON / Historico: 309
+[2026-12-30 19:09:22] Buscando: [Cultura Pop e Gastronomia] ...
+[2026-12-30 19:09:22] [ERRO] Serper API: 400 Client Error: Bad Request for url: https://google.serper.dev/news
+[2026-12-30 19:09:22]   Resultados retornados: 0
+[2026-12-30 19:09:25] Buscando: [Artes e Literatura] ...
+[2026-12-30 19:09:25] [ERRO] Serper API: 400 Client Error: Bad Request for url: https://google.serper.dev/news
+[2026-12-30 19:09:25]   Resultados retornados: 0
+[2026-12-30 19:09:27] Buscando: [Esportes e Aventura] ...
+[2026-12-30 19:09:27] [ERRO] Serper API: 400 Client Error: Bad Request for url: https://google.serper.dev/news
+[2026-12-30 19:09:27]   Resultados retornados: 0
+[2026-12-30 19:09:30] Buscando: [Ciência e Tecnologia] ...
+[2026-12-30 19:09:30] [ERRO] Serper API: 400 Client Error: Bad Request for url: https://google.serper.dev/news
+[2026-12-30 19:09:30]   Resultados retornados: 0
+[2026-12-30 19:09:33] Buscando: [Ciência e Tecnologia] ...
+[2026-12-30 19:09:33] [ERRO] Serper API: 400 Client Error: Bad Request for url: https://google.serper.dev/news
+[2026-12-30 19:09:33]   Resultados retornados: 0
+[2026-12-30 19:09:35] Buscando: [Solidariedade e Comunidade] ...
+[2026-12-30 19:09:35] [ERRO] Serper API: 400 Client Error: Bad Request for url: https://google.serper.dev/news
+[2026-12-30 19:09:35]   Resultados retornados: 0
+[2026-12-30 19:09:38] Buscando: [Histórias e Superação] ...
+[2026-12-30 19:09:38] [ERRO] Serper API: 400 Client Error: Bad Request for url: https://google.serper.dev/news
+[2026-12-30 19:09:38]   Resultados retornados: 0
+[2026-12-30 19:09:41] Buscando: [Carreira e Conquistas] ...
+[2026-12-30 19:09:41] [ERRO] Serper API: 400 Client Error: Bad Request for url: https://google.serper.dev/news
+[2026-12-30 19:09:41]   Resultados retornados: 0
+[2026-12-30 19:09:43] Buscando: [Carreira e Conquistas] ...
+[2026-12-30 19:09:43] [ERRO] Serper API: 400 Client Error: Bad Request for url: https://google.serper.dev/news
+[2026-12-30 19:09:43]   Resultados retornados: 0
+[2026-12-30 19:09:46] === Mineracao concluida. 0 novos rascunhos salvos em pre_curadoria/. ===
+[2026-12-30 19:09:46] Utilize scripts/promover_materia.py para aprovar e publicar as materias.
+[2026-12-30 19:09:46] === Iniciando minerador de Protagonistas ("Vida Além do Trabalho") ===
+[2026-12-30 19:09:46] Base anti-duplicidade: 4457 URLs, 4248 slugs, 4457 títulos.
+[2026-12-30 19:09:46] Buscando eixo humano: [Literatura e Artes] ...
+[2026-12-30 19:09:46]   [ERRO] Serper API: 400 Client Error: Bad Request for url: https://google.serper.dev/news
+[2026-12-30 19:09:46] Buscando eixo humano: [Literatura e Artes] ...
+[2026-12-30 19:09:46]   [ERRO] Serper API: 400 Client Error: Bad Request for url: https://google.serper.dev/news
+[2026-12-30 19:09:46] Buscando eixo humano: [Esportes e Desafios] ...
+[2026-12-30 19:09:47]   [ERRO] Serper API: 400 Client Error: Bad Request for url: https://google.serper.dev/news
+[2026-12-30 19:09:47] Buscando eixo humano: [Esportes e Desafios] ...
+[2026-12-30 19:09:47]   [ERRO] Serper API: 400 Client Error: Bad Request for url: https://google.serper.dev/news
+[2026-12-30 19:09:47] Buscando eixo humano: [Entretenimento e Cultura Pop] ...
+[2026-12-30 19:09:47]   [ERRO] Serper API: 400 Client Error: Bad Request for url: https://google.serper.dev/news
+[2026-12-30 19:09:47] Buscando eixo humano: [Entretenimento e Cultura Pop] ...
+[2026-12-30 19:09:47]   [ERRO] Serper API: 400 Client Error: Bad Request for url: https://google.serper.dev/news
+[2026-12-30 19:09:47] Buscando eixo humano: [Voluntariado e Causa Social] ...
+[2026-12-30 19:09:47]   [ERRO] Serper API: 400 Client Error: Bad Request for url: https://google.serper.dev/news
+[2026-12-30 19:09:47] Buscando eixo humano: [Voluntariado e Causa Social] ...
+[2026-12-30 19:09:47]   [ERRO] Serper API: 400 Client Error: Bad Request for url: https://google.serper.dev/news
+[2026-12-30 19:09:47] Buscando eixo humano: [Trajetoria e Superacao] ...
+[2026-12-30 19:09:47]   [ERRO] Serper API: 400 Client Error: Bad Request for url: https://google.serper.dev/news
+[2026-12-30 19:09:47] Buscando eixo humano: [Trajetoria e Superacao] ...
+[2026-12-30 19:09:48]   [ERRO] Serper API: 400 Client Error: Bad Request for url: https://google.serper.dev/news
+[2026-12-30 19:09:48] Buscando eixo humano: [Virais e Inusitados] ...
+[2026-12-30 19:09:48]   [ERRO] Serper API: 400 Client Error: Bad Request for url: https://google.serper.dev/news
+[2026-12-30 19:09:48] === Mineração Concluída: 0 novas matérias, 0 duplicatas bloqueadas, 0 burocracias expurgadas. ===
+[2026-12-30 19:09:48] === Iniciando Robô de Movimentação Funcional (Portal Publicoverso + DOU Oficial Direct) ===
+[2026-12-30 19:09:48] URLs de movimentação no historico: 4323
+[2026-12-30 19:09:48] --- [CAMADA 1] Minerando atos oficiais diretamente do in.gov.br (DOU) ---
+[2026-12-30 19:09:48] Buscando DOU Nativo: [Exoneração a Pedido (DOU)] ("exonerar a pedido")...
+[2026-12-30 19:09:50]   Encontrados 20 atos no DOU hoje.
+[2026-12-30 19:09:50]   [ATO DOU REGISTRADO] PORTARIA PGE Nº 87, DE 28 DE DEZEMBRO DE 2026... (30/12/2026)
+[2026-12-30 19:09:50]   [ATO DOU REGISTRADO] PORTARIA Nº 1.620, DE 29 DE DEZEMBRO DE 2026... (30/12/2026)
+[2026-12-30 19:09:50]   [ATO DOU REGISTRADO] PORTARIA Nº 1.621, DE 29 DE DEZEMBRO DE 2026... (30/12/2026)
+[2026-12-30 19:09:50]   [ATO DOU REGISTRADO] PORTARIA 2.095, de 29 de dezembro de 2026... (30/12/2026)
+[2026-12-30 19:09:50]   [ATO DOU REGISTRADO] PORTARIA Nº 3.190/IFFLU, DE 29 DE DEZEMBRO DE 2026... (30/12/2026)
+[2026-12-30 19:09:50]   [ATO DOU REGISTRADO] PORTARIA Nº 8.932/IFSP, DE 28 DE DEZEMBRO DE 2026... (30/12/2026)
+[2026-12-30 19:09:50]   [ATO DOU REGISTRADO] PORTARIA DE PESSOAL SE/CC/PR Nº 1.048, DE 28 DE DEZEMBRO DE ... (30/12/2026)
+[2026-12-30 19:09:50]   [ATO DOU REGISTRADO] PORTARIA - Gab Cmt Ex/C Ex Nº 337, DE 22 DE DEZEMBRO DE 2026... (30/12/2026)
+[2026-12-30 19:09:50]   [ATO DOU REGISTRADO] PORTARIA - D G P/C Ex Nº 190, DE 29 DE DEZEMBRO DE 2026... (30/12/2026)
+[2026-12-30 19:09:50]   [ATO DOU REGISTRADO] PORTARIA 3.428, DE 29 DE DEZEMBRO DE 2026... (30/12/2026)
+[2026-12-30 19:09:50]   [ATO DOU REGISTRADO] PORTARIAS 29 DE DEZEMBRO DE 2026... (30/12/2026)
+[2026-12-30 19:09:50]   [ATO DOU REGISTRADO] PORTARIA Nº 3.514, de 15 dezembro de 2026... (30/12/2026)
+[2026-12-30 19:09:50]   [ATO DOU REGISTRADO] PORTARIA Nº 3.632, DE 23 DE DEZEMBRO DE 2026... (30/12/2026)
+[2026-12-30 19:09:50]   [ATO DOU REGISTRADO] PORTARIA - C Ex Nº 1.679, DE 29 DE DEZEMBRO DE 2026... (30/12/2026)
+[2026-12-30 19:09:50]   [ATO DOU REGISTRADO] PORTARIA DE PESSOAL N° 297, DE 29 DE DEZEMBRO DE 2026... (30/12/2026)
+[2026-12-30 19:09:50]   [ATO DOU REGISTRADO] PORTARIA DE PESSOAL SE/MAPA Nº 2.299, DE 29 DE DEZEMBRO DE 2... (30/12/2026)
+[2026-12-30 19:09:50]   [ATO DOU REGISTRADO] Portaria UFPR nº 1.598, de 17 de Dezembro de 2026... (30/12/2026)
+[2026-12-30 19:09:51]   [ATO DOU REGISTRADO] PORTARIA Nº 8.043/REI/IFPA, DE 29 DE DEZEMBRO DE 2026... (30/12/2026)
+[2026-12-30 19:09:51]   [ATO DOU REGISTRADO] PORTARIA Nº 3.417, de 9 dezembro de 2026... (30/12/2026)
+[2026-12-30 19:09:51]   [ATO DOU REGISTRADO] ATO PRES/TRF2 Nº 728, DE 23 DE DEZEMBRO DE 2026... (30/12/2026)
+[2026-12-30 19:09:53] Buscando DOU Nativo: [Demissão a Bem do Serviço Público (DOU)] ("demissão")...
+[2026-12-30 19:09:55]   Encontrados 3 atos no DOU hoje.
+[2026-12-30 19:09:55]   [ATO DOU REGISTRADO] PORTARIAS PROGEPE DE 28 DE DEZEMBRO DE 2026... (30/12/2026)
+[2026-12-30 19:09:55]   [ATO DOU REGISTRADO] RESOLUÇÃO CFBM Nº 440, DE 15 DE DEZEMBRO DE 2026... (30/12/2026)
+[2026-12-30 19:09:55]   [ATO DOU REGISTRADO] EDITAL Nº 2903, DE 28 DE DEZEMBRO DE 2026... (30/12/2026)
+[2026-12-30 19:09:57] Buscando DOU Nativo: [Portaria de Nomeação (DOU)] ("nomear")...
+[2026-12-30 19:09:59]   Encontrados 20 atos no DOU hoje.
+[2026-12-30 19:09:59]   [ATO DOU REGISTRADO] PORTARIA Nº 753/DPM-BSB, DE 23 DE DEZEMBRO DE 2026... (30/12/2026)
+[2026-12-30 19:09:59]   [ATO DOU REGISTRADO] PORTARIAS DE PESSOAL RFB/SUCOR DE 28 DE DEZEMBRO DE 2026... (30/12/2026)
+[2026-12-30 19:09:59]   [ATO DOU REGISTRADO] PORTARIA DE PESSOAL RFB/SUTRI Nº 183, DE 28 DE DEZEMBRO DE 2... (30/12/2026)
+[2026-12-30 19:09:59]   [ATO DOU REGISTRADO] PORTARIA MINC Nº 845, DE 24 DE DEZEMBRO DE 2026... (30/12/2026)
+[2026-12-30 19:09:59]   [ATO DOU REGISTRADO] PORTARIA Nº 5.667/IFAL, DE 29 DE DEZEMBRO DE 2026... (30/12/2026)
+[2026-12-30 19:10:00]   [ATO DOU REGISTRADO] PORTARIA Nº 3.341/IFBA, DE 29 DE DEZEMBRO DE 2026... (30/12/2026)
+[2026-12-30 19:10:00]   [ATO DOU REGISTRADO] PORTARIA Nº 8.115/VLH/IFRO, DE 28 DE DEZEMBRO DE 2026... (30/12/2026)
+[2026-12-30 19:10:00]   [ATO DOU REGISTRADO] PORTARIA Nº 8.116/VLH/IFRO, DE 28 DE DEZEMBRO DE 2026... (30/12/2026)
+[2026-12-30 19:10:00]   [ATO DOU REGISTRADO] PORTARIA SPRF/CE/PRF nº 368, DE 28 DE DEZEMBRO DE 2026... (30/12/2026)
+[2026-12-30 19:10:00]   [ATO DOU REGISTRADO] PORTARIAS DE 29 DE DEZEMBRO DE 2026... (30/12/2026)
+[2026-12-30 19:10:00]   [ATO DOU REGISTRADO] PORTARIA N° 6.222 - GAB-REIT/IFMA, DE 29 DE DEZEMBRO DE 2026... (30/12/2026)
+[2026-12-30 19:10:00]   [ATO DOU REGISTRADO] PORTARIA DGP/PF Nº 4.873, DE 23 DE DEZEMBRO DE 2026... (30/12/2026)
+[2026-12-30 19:10:00]   [ATO DOU REGISTRADO] PORTARIA MTE Nº 2.268, DE 29 DE DEZEMBRO DE 2026... (30/12/2026)
+[2026-12-30 19:10:00]   [ATO DOU REGISTRADO] PORTARIA Nº 3.683/IFC, DE 22 DE DEZEMBRO DE 2026... (30/12/2026)
+[2026-12-30 19:10:00]   [ATO DOU REGISTRADO] PORTARIA Nº 5.673/IFAL, DE 29 DE DEZEMBRO DE 2026... (30/12/2026)
+[2026-12-30 19:10:00]   [ATO DOU REGISTRADO] PORTARIA Nº 3.340/IFBA, DE 29 DE DEZEMBRO DE 2026... (30/12/2026)
+[2026-12-30 19:10:00]   [ATO DOU REGISTRADO] PORTARIA Nº 3.167/IFFLU, DE 28 DE DEZEMBRO DE 2026... (30/12/2026)
+[2026-12-30 19:10:00]   [ATO DOU REGISTRADO] PORTARIA N° 6.224 - GAB-REIT/IFMA, DE 29 DE DEZEMBRO DE 2026... (30/12/2026)
+[2026-12-30 19:10:00]   [ATO DOU REGISTRADO] Portaria GABREITOR/IFSUDMG nº 1.384, de 29 de Dezembro de 20... (30/12/2026)
+[2026-12-30 19:10:03] Buscando DOU Nativo: [Vacância de Cargo (DOU)] ("conceder vacância")...
+[2026-12-30 19:10:03]   Encontrados 0 atos no DOU hoje.
+[2026-12-30 19:10:06] Buscando DOU Nativo: [Aposentadoria Voluntária (DOU)] ("conceder aposentadoria")...
+[2026-12-30 19:10:07]   Encontrados 20 atos no DOU hoje.
+[2026-12-30 19:10:07]   [ATO DOU REGISTRADO] PORTARIA N° 13.992, DE 14 DE DEZEMBRO DE 2026... (30/12/2026)
+[2026-12-30 19:10:07]   [ATO DOU REGISTRADO] PORTARIA Nº 5.771, de 29 de dezembro de 2026... (30/12/2026)
+[2026-12-30 19:10:07]   [ATO DOU REGISTRADO] PORTARIAS DE 29 DE DEZEMBRO DE 2026... (30/12/2026)
+[2026-12-30 19:10:07]   [ATO DOU REGISTRADO] Portaria SEGEP/MG/MS nº 630, de 28 de Dezembro de 2026... (30/12/2026)
+[2026-12-30 19:10:07]   [ATO DOU REGISTRADO] PORTARIA SEGEP/RJ Nº 1.974, DE 17 DE dezembro DE 2026... (30/12/2026)
+[2026-12-30 19:10:07]   [ATO DOU REGISTRADO] PORTARIA SEGEP/RJ Nº 1.889, DE 8 DE dezembro DE 2026... (30/12/2026)
+[2026-12-30 19:10:08]   [ATO DOU REGISTRADO] PORTARIA SEGEP/RJ Nº 1.975, DE 17 DE dezembro DE 2026... (30/12/2026)
+[2026-12-30 19:10:08]   [ATO DOU REGISTRADO] Portaria DIAP/INCA/MS nº 703, de 7 de Dezembro de 2026... (30/12/2026)
+[2026-12-30 19:10:08]   [ATO DOU REGISTRADO] PORTARIA Nº 133, DE 29 DE DEZEMBRO DE 2026... (30/12/2026)
+[2026-12-30 19:10:08]   [ATO DOU REGISTRADO] PORTARIA Nº 128.305, DE 27 DE NOVEMBRO DE 2026... (30/12/2026)
+[2026-12-30 19:10:08]   [ATO DOU REGISTRADO] PORTARIA Nº 5.721 de 21 de dezembro de 2026... (30/12/2026)
+[2026-12-30 19:10:08]   [ATO DOU REGISTRADO] PORTARIA TCU Nº 192, DE 28 DE DEZEMBRO DE 2026... (30/12/2026)
+[2026-12-30 19:10:08]   [ATO DOU REGISTRADO] PORTARIA 2.332, DE 28 DE DEZEMBRO DE 2026... (30/12/2026)
+[2026-12-30 19:10:08]   [ATO DOU REGISTRADO] PORTARIA SEGEP/PI N° 70, DE 14 DE DEZEMBRO DE 2026... (30/12/2026)
+[2026-12-30 19:10:08]   [ATO DOU REGISTRADO] PORTARIA GPR Nº 728, DE 29 DE OUTUBRO DE 2026... (30/12/2026)
+[2026-12-30 19:10:08]   [ATO DOU REGISTRADO] PORTARIA CGBEN/DECIPEX/SGP/MGI N° 15.490, DE 29 DE DEZEMBRO ... (30/12/2026)
+[2026-12-30 19:10:08]   [ATO DOU REGISTRADO] ATO Nº 766, DE 15 DE DEZEMBRO DE 2026... (30/12/2026)
+[2026-12-30 19:10:08]   [ATO DOU REGISTRADO] PORTARIA DE PESSOAL Nº 12, DE 6 DE NOVEMBRO DE 2026... (30/12/2026)
+[2026-12-30 19:10:08]   [ATO DOU REGISTRADO] PORTARIA N° 13.993, DE 14 DE DEZEMBRO DE 2026... (30/12/2026)
+[2026-12-30 19:10:08]   [ATO DOU REGISTRADO] PORTARIA Nº 5.723 de 21 de dezembro de 2026... (30/12/2026)
+[2026-12-30 19:10:11] --- [CAMADA 2] Minerando notícias e imprensa funcional via Serper News ---
+[2026-12-30 19:10:11] Buscando imprensa funcional: [Posse e Nomeação] ...
+[2026-12-30 19:10:11]   [ERRO] Serper API: 400 Client Error: Bad Request for url: https://google.serper.dev/news
+[2026-12-30 19:10:11] Buscando imprensa funcional: [Posse e Nomeação] ...
+[2026-12-30 19:10:11]   [ERRO] Serper API: 400 Client Error: Bad Request for url: https://google.serper.dev/news
+[2026-12-30 19:10:11] Buscando imprensa funcional: [Aposentadoria e Legado] ...
+[2026-12-30 19:10:11]   [ERRO] Serper API: 400 Client Error: Bad Request for url: https://google.serper.dev/news
+[2026-12-30 19:10:11] Buscando imprensa funcional: [Demissão a Bem do Serviço Público e PAD] ...
+[2026-12-30 19:10:11]   [ERRO] Serper API: 400 Client Error: Bad Request for url: https://google.serper.dev/news
+[2026-12-30 19:10:11] === Robô de Movimentação Funcional concluído. 62 novos registros adicionados. ===
+[2026-12-30 19:10:11] === Iniciando Radar de Concursos ===
+[2026-12-30 19:10:11] Editais existentes no radar: 427
+[2026-12-30 19:10:11] Buscando concursos: "inscrições abertas" ("concurso público" OR "processo seletivo") ("fed...
+[2026-12-30 19:10:12] [ERRO] Serper (concursos): 400 Client Error: Bad Request for url: https://google.serper.dev/search
+[2026-12-30 19:10:12]   Resultados: 0
+[2026-12-30 19:10:14] Buscando concursos: "edital publicado" "concurso público" ("DOU" OR "Diário Oficial") "vag...
+[2026-12-30 19:10:14] [ERRO] Serper (concursos): 400 Client Error: Bad Request for url: https://google.serper.dev/search
+[2026-12-30 19:10:14]   Resultados: 0
+[2026-12-30 19:10:17] Buscando concursos: site:cebraspe.org.br "inscrições" 2026...
+[2026-12-30 19:10:17] [ERRO] Serper (concursos): 400 Client Error: Bad Request for url: https://google.serper.dev/search
+[2026-12-30 19:10:17]   Resultados: 0
+[2026-12-30 19:10:19] Buscando concursos: site:conhecimento.fgv.br "concurso" "inscrições" 2026...
+[2026-12-30 19:10:20] [ERRO] Serper (concursos): 400 Client Error: Bad Request for url: https://google.serper.dev/search
+[2026-12-30 19:10:20]   Resultados: 0
+[2026-12-30 19:10:22] Buscando concursos: site:institutoaocp.org.br "edital" "inscrições abertas" 2026...
+[2026-12-30 19:10:22] [ERRO] Serper (concursos): 400 Client Error: Bad Request for url: https://google.serper.dev/search
+[2026-12-30 19:10:22]   Resultados: 0
+[2026-12-30 19:10:25] Buscando concursos: "concurso público" ("Receita Federal" OR "Banco Central" OR "Senado" O...
+[2026-12-30 19:10:25] [ERRO] Serper (concursos): 400 Client Error: Bad Request for url: https://google.serper.dev/search
+[2026-12-30 19:10:25]   Resultados: 0
+[2026-12-30 19:10:27] Buscando concursos: "concurso público" ("policial federal" OR "agente federal" OR "delegad...
+[2026-12-30 19:10:27] [ERRO] Serper (concursos): 400 Client Error: Bad Request for url: https://google.serper.dev/search
+[2026-12-30 19:10:27]   Resultados: 0
+[2026-12-30 19:10:30] Buscando concursos: "concurso público" ("Anatel" OR "ANAC" OR "ANVISA" OR "IBGE" OR "IPEA"...
+[2026-12-30 19:10:30] [ERRO] Serper (concursos): 400 Client Error: Bad Request for url: https://google.serper.dev/search
+[2026-12-30 19:10:30]   Resultados: 0
+[2026-12-30 19:10:33] === Radar concluído. 0 novos editais adicionados. Total: 427. ===
+[2026-12-30 19:10:33] Revise os editais com status "Em Analise" e altere para "Inscrições Abertas" apos verificacao manual.
