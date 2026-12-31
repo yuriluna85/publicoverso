@@ -31261,3 +31261,162 @@
 [2026-12-31 01:32:20]   Resultados: 0
 [2026-12-31 01:32:23] === Radar concluído. 0 novos editais adicionados. Total: 427. ===
 [2026-12-31 01:32:23] Revise os editais com status "Em Analise" e altere para "Inscrições Abertas" apos verificacao manual.
+[2026-12-31 19:37:21] === Iniciando mineracao de histórias ===
+[2026-12-31 19:37:21] Registros existentes no JSON / Historico: 309
+[2026-12-31 19:37:21] Buscando: [Cultura Pop e Gastronomia] ...
+[2026-12-31 19:37:21] [ERRO] Serper API: 400 Client Error: Bad Request for url: https://google.serper.dev/news
+[2026-12-31 19:37:21]   Resultados retornados: 0
+[2026-12-31 19:37:23] Buscando: [Artes e Literatura] ...
+[2026-12-31 19:37:24] [ERRO] Serper API: 400 Client Error: Bad Request for url: https://google.serper.dev/news
+[2026-12-31 19:37:24]   Resultados retornados: 0
+[2026-12-31 19:37:26] Buscando: [Esportes e Aventura] ...
+[2026-12-31 19:37:26] [ERRO] Serper API: 400 Client Error: Bad Request for url: https://google.serper.dev/news
+[2026-12-31 19:37:26]   Resultados retornados: 0
+[2026-12-31 19:37:29] Buscando: [Ciência e Tecnologia] ...
+[2026-12-31 19:37:29] [ERRO] Serper API: 400 Client Error: Bad Request for url: https://google.serper.dev/news
+[2026-12-31 19:37:29]   Resultados retornados: 0
+[2026-12-31 19:37:31] Buscando: [Ciência e Tecnologia] ...
+[2026-12-31 19:37:31] [ERRO] Serper API: 400 Client Error: Bad Request for url: https://google.serper.dev/news
+[2026-12-31 19:37:31]   Resultados retornados: 0
+[2026-12-31 19:37:34] Buscando: [Solidariedade e Comunidade] ...
+[2026-12-31 19:37:34] [ERRO] Serper API: 400 Client Error: Bad Request for url: https://google.serper.dev/news
+[2026-12-31 19:37:34]   Resultados retornados: 0
+[2026-12-31 19:37:37] Buscando: [Histórias e Superação] ...
+[2026-12-31 19:37:37] [ERRO] Serper API: 400 Client Error: Bad Request for url: https://google.serper.dev/news
+[2026-12-31 19:37:37]   Resultados retornados: 0
+[2026-12-31 19:37:39] Buscando: [Carreira e Conquistas] ...
+[2026-12-31 19:37:39] [ERRO] Serper API: 400 Client Error: Bad Request for url: https://google.serper.dev/news
+[2026-12-31 19:37:39]   Resultados retornados: 0
+[2026-12-31 19:37:42] Buscando: [Carreira e Conquistas] ...
+[2026-12-31 19:37:42] [ERRO] Serper API: 400 Client Error: Bad Request for url: https://google.serper.dev/news
+[2026-12-31 19:37:42]   Resultados retornados: 0
+[2026-12-31 19:37:44] === Mineracao concluida. 0 novos rascunhos salvos em pre_curadoria/. ===
+[2026-12-31 19:37:44] Utilize scripts/promover_materia.py para aprovar e publicar as materias.
+[2026-12-31 19:37:45] === Iniciando minerador de Protagonistas ("Vida Além do Trabalho") ===
+[2026-12-31 19:37:45] Base anti-duplicidade: 4519 URLs, 4309 slugs, 4519 títulos.
+[2026-12-31 19:37:45] Buscando eixo humano: [Literatura e Artes] ...
+[2026-12-31 19:37:45]   [ERRO] Serper API: 400 Client Error: Bad Request for url: https://google.serper.dev/news
+[2026-12-31 19:37:45] Buscando eixo humano: [Literatura e Artes] ...
+[2026-12-31 19:37:45]   [ERRO] Serper API: 400 Client Error: Bad Request for url: https://google.serper.dev/news
+[2026-12-31 19:37:45] Buscando eixo humano: [Esportes e Desafios] ...
+[2026-12-31 19:37:45]   [ERRO] Serper API: 400 Client Error: Bad Request for url: https://google.serper.dev/news
+[2026-12-31 19:37:45] Buscando eixo humano: [Esportes e Desafios] ...
+[2026-12-31 19:37:45]   [ERRO] Serper API: 400 Client Error: Bad Request for url: https://google.serper.dev/news
+[2026-12-31 19:37:45] Buscando eixo humano: [Entretenimento e Cultura Pop] ...
+[2026-12-31 19:37:45]   [ERRO] Serper API: 400 Client Error: Bad Request for url: https://google.serper.dev/news
+[2026-12-31 19:37:45] Buscando eixo humano: [Entretenimento e Cultura Pop] ...
+[2026-12-31 19:37:45]   [ERRO] Serper API: 400 Client Error: Bad Request for url: https://google.serper.dev/news
+[2026-12-31 19:37:45] Buscando eixo humano: [Voluntariado e Causa Social] ...
+[2026-12-31 19:37:45]   [ERRO] Serper API: 400 Client Error: Bad Request for url: https://google.serper.dev/news
+[2026-12-31 19:37:45] Buscando eixo humano: [Voluntariado e Causa Social] ...
+[2026-12-31 19:37:46]   [ERRO] Serper API: 400 Client Error: Bad Request for url: https://google.serper.dev/news
+[2026-12-31 19:37:46] Buscando eixo humano: [Trajetoria e Superacao] ...
+[2026-12-31 19:37:46]   [ERRO] Serper API: 400 Client Error: Bad Request for url: https://google.serper.dev/news
+[2026-12-31 19:37:46] Buscando eixo humano: [Trajetoria e Superacao] ...
+[2026-12-31 19:37:46]   [ERRO] Serper API: 400 Client Error: Bad Request for url: https://google.serper.dev/news
+[2026-12-31 19:37:46] Buscando eixo humano: [Virais e Inusitados] ...
+[2026-12-31 19:37:46]   [ERRO] Serper API: 400 Client Error: Bad Request for url: https://google.serper.dev/news
+[2026-12-31 19:37:46] === Mineração Concluída: 0 novas matérias, 0 duplicatas bloqueadas, 0 burocracias expurgadas. ===
+[2026-12-31 19:37:46] === Iniciando Robô de Movimentação Funcional (Portal Publicoverso + DOU Oficial Direct) ===
+[2026-12-31 19:37:46] URLs de movimentação no historico: 4385
+[2026-12-31 19:37:46] --- [CAMADA 1] Minerando atos oficiais diretamente do in.gov.br (DOU) ---
+[2026-12-31 19:37:46] Buscando DOU Nativo: [Exoneração a Pedido (DOU)] ("exonerar a pedido")...
+[2026-12-31 19:37:50]   Encontrados 11 atos no DOU hoje.
+[2026-12-31 19:37:50]   [ATO DOU REGISTRADO] PORTARIA Nº 61 - PTTC/EME, DE 29 DE DEZEMBRO DE 2026... (31/12/2026)
+[2026-12-31 19:37:50]   [ATO DOU REGISTRADO] PORTARIA Nº 1.042, DE 30 DE DEZEMBRO DE 2026... (31/12/2026)
+[2026-12-31 19:37:50]   [ATO DOU REGISTRADO] PORTARIA Nº 2.677/UFCIRJ, DE 29 DE DEZEMBRO DE 2026... (31/12/2026)
+[2026-12-31 19:37:50]   [ATO DOU REGISTRADO] PORTARIAS DE PESSOAL FUNAI DE 30 DE DEZEMBRO DE 2026... (31/12/2026)
+[2026-12-31 19:37:50]   [ATO DOU REGISTRADO] Portaria SEMF - SRSUL/INSS Nº 27, DE 29 DE dezembro DE 2026... (31/12/2026)
+[2026-12-31 19:37:50]   [ATO DOU REGISTRADO] PORTARIA Nº 3.709, DE 23 DE DEZEMBRO DE 2026... (31/12/2026)
+[2026-12-31 19:37:51]   [ATO DOU REGISTRADO] PORTARIAS DE 30 DE DEZEMBRO DE 2026... (31/12/2026)
+[2026-12-31 19:37:51]   [ATO DOU REGISTRADO] PORTARIA DE PESSOAL SECEX/MMA N° 1.161, DE 30 DE DEZEMBRO DE... (31/12/2026)
+[2026-12-31 19:37:51]   [ATO DOU REGISTRADO] PORTARIA Nº 257, DE 30 DE DEZEMBRO DE 2026... (31/12/2026)
+[2026-12-31 19:37:51]   [ATO DOU REGISTRADO] RETIFICAÇÃO... (31/12/2026)
+[2026-12-31 19:37:51]   [ATO DOU REGISTRADO] PORTARIA DAP Nº 2.387, de 10 de dezembro de 2026... (31/12/2026)
+[2026-12-31 19:37:53] Buscando DOU Nativo: [Demissão a Bem do Serviço Público (DOU)] ("demissão")...
+[2026-12-31 19:37:55]   Encontrados 1 atos no DOU hoje.
+[2026-12-31 19:37:55]   [ATO DOU REGISTRADO] Edital - DPU/GABDPGF DPGU - Nº 1, DE 30 DE dezembro DE 2026... (31/12/2026)
+[2026-12-31 19:37:57] Buscando DOU Nativo: [Portaria de Nomeação (DOU)] ("nomear")...
+[2026-12-31 19:38:00]   Encontrados 20 atos no DOU hoje.
+[2026-12-31 19:38:00]   [ATO DOU REGISTRADO] EDITAL AGU/CSAGU Nº 1 - MATRIZ, DE 29 DE DEZEMBRO DE 2026... (31/12/2026)
+[2026-12-31 19:38:00]   [ATO DOU REGISTRADO] EDITAL csagu Nº 1 - PFN, DE 29 DE DEZEMBRO DE 2026... (31/12/2026)
+[2026-12-31 19:38:00]   [ATO DOU REGISTRADO] EDITAL csagu Nº 1 - ADVOGADO da união, DE 29 DE dezembro DE ... (31/12/2026)
+[2026-12-31 19:38:01]   [ATO DOU REGISTRADO] EDITAL Nº 1 - AGU-ENAP, DE 29 DE DEZEMBRO DE 2026... (31/12/2026)
+[2026-12-31 19:38:01]   [ATO DOU REGISTRADO] EDITAL AGU Nº 1 - PROCURADOR DO BANCO CENTRAL DO BRASIL, DE ... (31/12/2026)
+[2026-12-31 19:38:01]   [ATO DOU REGISTRADO] EDITAL AGU Nº 1 - PROCURADOR FEDERAL, DE 29 DE DEZEMBRO DE 2... (31/12/2026)
+[2026-12-31 19:38:01]   [ATO DOU REGISTRADO] PORTARIA SUSEP Nº 8.638, de 30 de dezembro de 2026... (31/12/2026)
+[2026-12-31 19:38:01]   [ATO DOU REGISTRADO] DECRETO Nº 13.225, DE 30 DE DEZEMBRO DE 2026... (31/12/2026)
+[2026-12-31 19:38:01]   [ATO DOU REGISTRADO] PORTARIA GM/MMA Nº 1.872, DE 29 DE DEZEMBRO DE 2026... (31/12/2026)
+[2026-12-31 19:38:01]   [ATO DOU REGISTRADO] DESPACHO DECISÓRIO Nº 430/2026/COGAB-PRES/GAB-PRES/PRES-FUNA... (31/12/2026)
+[2026-12-31 19:38:01]   [ATO DOU REGISTRADO] PORTARIA MPA Nº 809, DE 23 DE DEZEMBRO DE 2026... (31/12/2026)
+[2026-12-31 19:38:01]   [ATO DOU REGISTRADO] RESOLUÇÃO CREF14/GO Nº 166, de 30 de dezembro de 2026.... (31/12/2026)
+[2026-12-31 19:38:01]   [ATO DOU REGISTRADO] RESOLUÇÃO CREDEN Nº 3, DE 30 DE DEZEMBRO DE 2026... (31/12/2026)
+[2026-12-31 19:38:01]   [ATO DOU REGISTRADO] Portaria ICMBio Nº 5.807, de 30 de dezembro de 2026... (31/12/2026)
+[2026-12-31 19:38:02]   [ATO DOU REGISTRADO] RESOLUÇÃO - CDR Nº 39, DE 29 DE DEZEMBRO DE 2026... (31/12/2026)
+[2026-12-31 19:38:02]   [ATO DOU REGISTRADO] PORTARIA SDA/MAPA Nº 1.734, DE 30 DE DEZEMBRO DE 2026... (31/12/2026)
+[2026-12-31 19:38:02]   [ATO DOU REGISTRADO] PORTARIA Nº 3.985, DE 28 DE DEZEMBRO DE 2026... (31/12/2026)
+[2026-12-31 19:38:02]   [ATO DOU REGISTRADO] DESPACHO DECISÓRIO Nº 431/2026/COGAB-PRES/GAB-PRES/PRES-FUNA... (31/12/2026)
+[2026-12-31 19:38:02]   [ATO DOU REGISTRADO] RESOLUÇÃO CONDEL/SUDECO Nº 192, DE 9 de dezembro DE 2026... (31/12/2026)
+[2026-12-31 19:38:02]   [ATO DOU REGISTRADO] PORTARIA SGTES/MS Nº 424, DE 29 DE DEZEMBRO DE 2026... (31/12/2026)
+[2026-12-31 19:38:04] Buscando DOU Nativo: [Vacância de Cargo (DOU)] ("conceder vacância")...
+[2026-12-31 19:38:05]   Encontrados 0 atos no DOU hoje.
+[2026-12-31 19:38:08] Buscando DOU Nativo: [Aposentadoria Voluntária (DOU)] ("conceder aposentadoria")...
+[2026-12-31 19:38:09]   Encontrados 20 atos no DOU hoje.
+[2026-12-31 19:38:09]   [ATO DOU REGISTRADO] Portaria de Pessoal MAPA nº 347, de 30 de DEZembro de 2026... (31/12/2026)
+[2026-12-31 19:38:09]   [ATO DOU REGISTRADO] PORTARIA Nº 1.692, DE 15 DE DEZEMBRO DE 2026... (31/12/2026)
+[2026-12-31 19:38:10]   [ATO DOU REGISTRADO] PORTARIA Nº 687, DE 28 DE DEZEMBRO DE 2026... (31/12/2026)
+[2026-12-31 19:38:10]   [ATO DOU REGISTRADO] PORTARIA SFA-PB N° 135, DE 28 DE DEZEMBRO DE 2026... (31/12/2026)
+[2026-12-31 19:38:10]   [ATO DOU REGISTRADO] PORTARIA Nº 1.333, DE 30 DE DEZEMBRO DE 2026... (31/12/2026)
+[2026-12-31 19:38:10]   [ATO DOU REGISTRADO] PORTARIA DCOMB-RPPU/INSS N° 987, DE 18 DE DEZEMBRO DE 2026... (31/12/2026)
+[2026-12-31 19:38:10]   [ATO DOU REGISTRADO] PORTARIA STO-RN/MAPA Nº 435, DE 14 DE DEZEMBRO DE 2026... (31/12/2026)
+[2026-12-31 19:38:10]   [ATO DOU REGISTRADO] PORTARIA Nº 3.744, 29 DE DEZEMBRO DE 2026... (31/12/2026)
+[2026-12-31 19:38:10]   [ATO DOU REGISTRADO] PORTARIA Nº 688, DE 28 DE DEZEMBRO DE 2026... (31/12/2026)
+[2026-12-31 19:38:10]   [ATO DOU REGISTRADO] PORTARIA GABREI N° 9.355 , DE 28 DE DEZEMBRO DE 2026... (31/12/2026)
+[2026-12-31 19:38:10]   [ATO DOU REGISTRADO] Portaria Nº 4.807/SAGEP-AP, DE 17 DE dEZEMBRO DE 2026... (31/12/2026)
+[2026-12-31 19:38:10]   [ATO DOU REGISTRADO] PORTARIAS de 30 DE DEZEMBRO DE 2026... (31/12/2026)
+[2026-12-31 19:38:10]   [ATO DOU REGISTRADO] PORTARIA PROGEP-DLCP N° 402, DE 24 DE DEZEMBRO DE 2026... (31/12/2026)
+[2026-12-31 19:38:11]   [ATO DOU REGISTRADO] PORTARIAS DE 27 DE DEZEMBRO DE 2026... (31/12/2026)
+[2026-12-31 19:38:11]   [ATO DOU REGISTRADO] PORTARIA Nº 333, DE 28 DE DEZEMBRO DE 2026... (31/12/2026)
+[2026-12-31 19:38:11]   [ATO DOU REGISTRADO] Portaria de Pessoal MAPA nº 340, de 17 de dezembro de 2026... (31/12/2026)
+[2026-12-31 19:38:11]   [ATO DOU REGISTRADO] PORTARIA Nº 1.693, DE 15 DE DEZEMBRO DE 2026... (31/12/2026)
+[2026-12-31 19:38:11]   [ATO DOU REGISTRADO] PORTARIA DE PESSOAL Nº 1.310, DE 28 DE DEZEMBRO DE 2026... (31/12/2026)
+[2026-12-31 19:38:11]   [ATO DOU REGISTRADO] PORTARIA DGP/PF Nº 4.909, DE 17 DE DEZEMBRO DE 2026... (31/12/2026)
+[2026-12-31 19:38:11]   [ATO DOU REGISTRADO] Portaria DCOMB-RPPU/INSS Nº 1.018, DE 29 DE DEZEMBRO DE 2026... (31/12/2026)
+[2026-12-31 19:38:14] --- [CAMADA 2] Minerando notícias e imprensa funcional via Serper News ---
+[2026-12-31 19:38:14] Buscando imprensa funcional: [Posse e Nomeação] ...
+[2026-12-31 19:38:14]   [ERRO] Serper API: 400 Client Error: Bad Request for url: https://google.serper.dev/news
+[2026-12-31 19:38:14] Buscando imprensa funcional: [Posse e Nomeação] ...
+[2026-12-31 19:38:14]   [ERRO] Serper API: 400 Client Error: Bad Request for url: https://google.serper.dev/news
+[2026-12-31 19:38:14] Buscando imprensa funcional: [Aposentadoria e Legado] ...
+[2026-12-31 19:38:14]   [ERRO] Serper API: 400 Client Error: Bad Request for url: https://google.serper.dev/news
+[2026-12-31 19:38:14] Buscando imprensa funcional: [Demissão a Bem do Serviço Público e PAD] ...
+[2026-12-31 19:38:14]   [ERRO] Serper API: 400 Client Error: Bad Request for url: https://google.serper.dev/news
+[2026-12-31 19:38:14] === Robô de Movimentação Funcional concluído. 52 novos registros adicionados. ===
+[2026-12-31 19:38:14] === Iniciando Radar de Concursos ===
+[2026-12-31 19:38:14] Editais existentes no radar: 427
+[2026-12-31 19:38:14] Buscando concursos: "inscrições abertas" ("concurso público" OR "processo seletivo") ("fed...
+[2026-12-31 19:38:14] [ERRO] Serper (concursos): 400 Client Error: Bad Request for url: https://google.serper.dev/search
+[2026-12-31 19:38:14]   Resultados: 0
+[2026-12-31 19:38:17] Buscando concursos: "edital publicado" "concurso público" ("DOU" OR "Diário Oficial") "vag...
+[2026-12-31 19:38:17] [ERRO] Serper (concursos): 400 Client Error: Bad Request for url: https://google.serper.dev/search
+[2026-12-31 19:38:17]   Resultados: 0
+[2026-12-31 19:38:19] Buscando concursos: site:cebraspe.org.br "inscrições" 2026...
+[2026-12-31 19:38:20] [ERRO] Serper (concursos): 400 Client Error: Bad Request for url: https://google.serper.dev/search
+[2026-12-31 19:38:20]   Resultados: 0
+[2026-12-31 19:38:22] Buscando concursos: site:conhecimento.fgv.br "concurso" "inscrições" 2026...
+[2026-12-31 19:38:22] [ERRO] Serper (concursos): 400 Client Error: Bad Request for url: https://google.serper.dev/search
+[2026-12-31 19:38:22]   Resultados: 0
+[2026-12-31 19:38:25] Buscando concursos: site:institutoaocp.org.br "edital" "inscrições abertas" 2026...
+[2026-12-31 19:38:25] [ERRO] Serper (concursos): 400 Client Error: Bad Request for url: https://google.serper.dev/search
+[2026-12-31 19:38:25]   Resultados: 0
+[2026-12-31 19:38:27] Buscando concursos: "concurso público" ("Receita Federal" OR "Banco Central" OR "Senado" O...
+[2026-12-31 19:38:27] [ERRO] Serper (concursos): 400 Client Error: Bad Request for url: https://google.serper.dev/search
+[2026-12-31 19:38:27]   Resultados: 0
+[2026-12-31 19:38:30] Buscando concursos: "concurso público" ("policial federal" OR "agente federal" OR "delegad...
+[2026-12-31 19:38:30] [ERRO] Serper (concursos): 400 Client Error: Bad Request for url: https://google.serper.dev/search
+[2026-12-31 19:38:30]   Resultados: 0
+[2026-12-31 19:38:32] Buscando concursos: "concurso público" ("Anatel" OR "ANAC" OR "ANVISA" OR "IBGE" OR "IPEA"...
+[2026-12-31 19:38:33] [ERRO] Serper (concursos): 400 Client Error: Bad Request for url: https://google.serper.dev/search
+[2026-12-31 19:38:33]   Resultados: 0
+[2026-12-31 19:38:35] === Radar concluído. 0 novos editais adicionados. Total: 427. ===
+[2026-12-31 19:38:35] Revise os editais com status "Em Analise" e altere para "Inscrições Abertas" apos verificacao manual.

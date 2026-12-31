@@ -1,5 +1,525 @@
 [
   {
+    "id": "dou-920088de57",
+    "data": "31/12/2026",
+    "categoria": "Histórias e Superação",
+    "titulo": "Portaria DCOMB-RPPU/INSS Nº 1.018, DE 29 DE DEZEMBRO DE 2026",
+    "resumo": "SEI nº 35014.365819/2026-92 e Tarefa PAT nº 9255571561050, e na forma da legislação vigente, resolve: Conceder ... aposentadoria voluntária à servidora MARIA LÚCIA DE ALMEIDA DOS SANTOS, matrícula 094",
+    "fonte": "Diário Oficial da União (DO2)",
+    "url_original": "https://www.in.gov.br/web/dou/-/portaria-dcomb-rppu/inss-n-1.018-de-29-de-dezembro-de-2026-753630378",
+    "status_curadoria": "Pendente"
+  },
+  {
+    "id": "dou-1d4589a734",
+    "data": "31/12/2026",
+    "categoria": "Histórias e Superação",
+    "titulo": "PORTARIA DGP/PF Nº 4.909, DE 17 DE DEZEMBRO DE 2026",
+    "resumo": "de 17/10/2018, e tendo em vista o que consta do Processo nº 08360.010295/2026-92, resolve: Art. 1º Conceder ... aposentadoria especial voluntária, com integralidade e paridade, a ROBERTO ANTONIO SALES",
+    "fonte": "Diário Oficial da União (DO2)",
+    "url_original": "https://www.in.gov.br/web/dou/-/portaria-dgp/pf-n-4.909-de-17-de-dezembro-de-2026-753630692",
+    "status_curadoria": "Pendente"
+  },
+  {
+    "id": "dou-e70c720e68",
+    "data": "31/12/2026",
+    "categoria": "Histórias e Superação",
+    "titulo": "PORTARIA DE PESSOAL Nº 1.310, DE 28 DE DEZEMBRO DE 2026",
+    "resumo": "legais e regimentais e de acordo com o processo SEI/UFTM nº 23085.014548/2026-97, resolve: Art. 1º Conceder ... aposentadoria voluntária ao servidor PAULO SERGIO ALVES DA SILVA, Siape 1140061, ocupant",
+    "fonte": "Diário Oficial da União (DO2)",
+    "url_original": "https://www.in.gov.br/web/dou/-/portaria-de-pessoal-n-1.310-de-28-de-dezembro-de-2026-753631143",
+    "status_curadoria": "Pendente"
+  },
+  {
+    "id": "dou-3d864ecc51",
+    "data": "31/12/2026",
+    "categoria": "Histórias e Superação",
+    "titulo": "PORTARIA Nº 1.693, DE 15 DE DEZEMBRO DE 2026",
+    "resumo": "por meio da Portaria n. 83/2025 - PRODEP e considerando o processo n. 23066.083215/2026-36, resolve: Conceder ... aposentadoria voluntária, com proventos integrais, a FRANCISCO ANTONIO ZORZO, matrícul",
+    "fonte": "Diário Oficial da União (DO2)",
+    "url_original": "https://www.in.gov.br/web/dou/-/portaria-n-1.693-de-15-de-dezembro-de-2026-753631324",
+    "status_curadoria": "Pendente"
+  },
+  {
+    "id": "dou-6190db27cd",
+    "data": "31/12/2026",
+    "categoria": "Histórias e Superação",
+    "titulo": "Portaria de Pessoal MAPA nº 340, de 17 de dezembro de 2026",
+    "resumo": "16 subsequente e tendo em vista o que consta do processo nº 21000.094199/2026-46; resolve: Art. 1º Conceder ... aposentadoria voluntária, com proventos integrais, à servidora WALKIRIA VICENTE BENICIO,",
+    "fonte": "Diário Oficial da União (DO2)",
+    "url_original": "https://www.in.gov.br/web/dou/-/portaria-de-pessoal-mapa-n-340-de-17-de-dezembro-de-2026-753631960",
+    "status_curadoria": "Pendente"
+  },
+  {
+    "id": "dou-41f6366472",
+    "data": "31/12/2026",
+    "categoria": "Histórias e Superação",
+    "titulo": "PORTARIA Nº 333, DE 28 DE DEZEMBRO DE 2026",
+    "resumo": "delegadas pela Portaria SE/MS nº 32, de 19/01/2026, publicada no DOU nº15, de 22/01/2026, resolve: Conceder ... aposentadoria voluntária ao servidor HELIO BATISTA DE ARAUJO, Motorista Oficial, NI, Cla",
+    "fonte": "Diário Oficial da União (DO2)",
+    "url_original": "https://www.in.gov.br/web/dou/-/portaria-n-333-de-28-de-dezembro-de-2026-753640752",
+    "status_curadoria": "Pendente"
+  },
+  {
+    "id": "dou-1076dd0ed9",
+    "data": "31/12/2026",
+    "categoria": "Histórias e Superação",
+    "titulo": "PORTARIAS DE 27 DE DEZEMBRO DE 2026",
+    "resumo": "delegadas pela Portaria SE/MS nº 32, de 19/01/2026, publicada no DOU nº15, de 22/01/2026, resolve: Nº 329 - Conceder ... aposentadoria voluntária à servidora MARIA DE FATIMA TORRES CAMILLO, Visitador ",
+    "fonte": "Diário Oficial da União (DO2)",
+    "url_original": "https://www.in.gov.br/web/dou/-/portarias-de-27-de-dezembro-de-2026-753640780",
+    "status_curadoria": "Pendente"
+  },
+  {
+    "id": "dou-ef9208a476",
+    "data": "31/12/2026",
+    "categoria": "Histórias e Superação",
+    "titulo": "PORTARIA PROGEP-DLCP N° 402, DE 24 DE DEZEMBRO DE 2026",
+    "resumo": ", do Estatuto da UFPB, e tendo em vista o que consta no Processo nº 23074.130411/2026-55 , resolve: Conceder ... aposentadoria voluntária ao (a) servidor (a) JUVINO ALVES MAIA JUNIOR, matrícula SIAPE ",
+    "fonte": "Diário Oficial da União (DO2)",
+    "url_original": "https://www.in.gov.br/web/dou/-/portaria-progep-dlcp-n-402-de-24-de-dezembro-de-2026-753642048",
+    "status_curadoria": "Pendente"
+  },
+  {
+    "id": "dou-8c537fe700",
+    "data": "31/12/2026",
+    "categoria": "Histórias e Superação",
+    "titulo": "PORTARIAS de 30 DE DEZEMBRO DE 2026",
+    "resumo": "Nº 3.378 Processo nº 23152.000874/2026-76 - Art. 1º Conceder aposentadoria voluntária à servidora Irma ... Nº 3.379 Processo nº 23148.006299/2026-84 - Art. 1º Conceder aposentadoria voluntária à servi",
+    "fonte": "Diário Oficial da União (DO2)",
+    "url_original": "https://www.in.gov.br/web/dou/-/portarias-de-30-de-dezembro-de-2026-753642494",
+    "status_curadoria": "Pendente"
+  },
+  {
+    "id": "dou-175b048058",
+    "data": "31/12/2026",
+    "categoria": "Histórias e Superação",
+    "titulo": "Portaria Nº 4.807/SAGEP-AP, DE 17 DE dEZEMBRO DE 2026",
+    "resumo": "nº 4, de 7 subsequente, e tendo em vista o que consta no processo nº 25115.000164/2026-18, Art. 1º CONCEDER ... , Aposentadoria voluntária à servidora NILZA CARNEIRO DE OLIVEIRA CARDOSO, Matrícula SIA",
+    "fonte": "Diário Oficial da União (DO2)",
+    "url_original": "https://www.in.gov.br/web/dou/-/portaria-n-4.807/sagep-ap-de-17-de-dezembro-de-2026-753643233",
+    "status_curadoria": "Pendente"
+  },
+  {
+    "id": "dou-31468fd76d",
+    "data": "31/12/2026",
+    "categoria": "Histórias e Superação",
+    "titulo": "PORTARIA GABREI N° 9.355 , DE 28 DE DEZEMBRO DE 2026",
+    "resumo": "Geral da UFRRJ e, tendo em vista o que consta do processo n.º 23083.042278/2026-24, Resolve: Art. 1º Conceder ... aposentadoria voluntária com proventos integrais a HIGINO MARCOS LOPES, matrícula SIAP",
+    "fonte": "Diário Oficial da União (DO2)",
+    "url_original": "https://www.in.gov.br/web/dou/-/portaria-gabrei-n-9.355-de-28-de-dezembro-de-2026-753644938",
+    "status_curadoria": "Pendente"
+  },
+  {
+    "id": "dou-f60ae5fbaf",
+    "data": "31/12/2026",
+    "categoria": "Histórias e Superação",
+    "titulo": "PORTARIA Nº 688, DE 28 DE DEZEMBRO DE 2026",
+    "resumo": "União n. 152, de 9 de agosto de 2016, e do que consta do Processo n. 25759.921318/2021-27, resolve: Conceder ... aposentadoria voluntária à servidora WANDA FORNACIARI AUGUSTO, matrícula Siape 1491073,",
+    "fonte": "Diário Oficial da União (DO2)",
+    "url_original": "https://www.in.gov.br/web/dou/-/portaria-n-688-de-28-de-dezembro-de-2026-753645705",
+    "status_curadoria": "Pendente"
+  },
+  {
+    "id": "dou-f0cc71e210",
+    "data": "31/12/2026",
+    "categoria": "Histórias e Superação",
+    "titulo": "PORTARIA Nº 3.744, 29 DE DEZEMBRO DE 2026",
+    "resumo": "de 09 de janeiro de 2025 e, de acordo com o que consta no Processo nº 23088.031664/2026-41, resolve: CONCEDER ... aposentadoria voluntária, a partir de 31/12/2026, com fundamento no art. 20, § 2º, Inc",
+    "fonte": "Diário Oficial da União (DO2)",
+    "url_original": "https://www.in.gov.br/web/dou/-/portaria-n-3.744-29-de-dezembro-de-2026-753646202",
+    "status_curadoria": "Pendente"
+  },
+  {
+    "id": "dou-2f56909c9f",
+    "data": "31/12/2026",
+    "categoria": "Histórias e Superação",
+    "titulo": "PORTARIA STO-RN/MAPA Nº 435, DE 14 DE DEZEMBRO DE 2026",
+    "resumo": "DE MAIO DE 2023, e tendo em vista o que consta do processo nº 21040.002044/2026-15, resolve: Art. 1º Conceder ... aposentadoria voluntária ao servidor FLÁVIO RAMOS DE LIMA, matrícula SIAPE nº 1603591,",
+    "fonte": "Diário Oficial da União (DO2)",
+    "url_original": "https://www.in.gov.br/web/dou/-/portaria-sto-rn/mapa-n-435-de-14-de-dezembro-de-2026-753646913",
+    "status_curadoria": "Pendente"
+  },
+  {
+    "id": "dou-5b6346c882",
+    "data": "31/12/2026",
+    "categoria": "Histórias e Superação",
+    "titulo": "PORTARIA DCOMB-RPPU/INSS N° 987, DE 18 DE DEZEMBRO DE 2026",
+    "resumo": "nº 35014.345248/2026-70, e Tarefa PAT nº 5308317576423, e na forma da legislação vigente, Resolve: Conceder ... aposentadoria voluntária a servidora MARIA DE LOURDES SCHOMMER, matrícula SIAPE 1490166,",
+    "fonte": "Diário Oficial da União (DO2)",
+    "url_original": "https://www.in.gov.br/web/dou/-/portaria-dcomb-rppu/inss-n-987-de-18-de-dezembro-de-2026-753647466",
+    "status_curadoria": "Pendente"
+  },
+  {
+    "id": "dou-59d12d4c8c",
+    "data": "31/12/2026",
+    "categoria": "Histórias e Superação",
+    "titulo": "PORTARIA Nº 1.333, DE 30 DE DEZEMBRO DE 2026",
+    "resumo": "publicada no DOU de 13/11/2019, e considerando o que consta do processo nº 23077.190548/2026-91, resolve: Conceder ... aposentadoria voluntária, com proventos integrais e paridade a STENIO GOMES DA SI",
+    "fonte": "Diário Oficial da União (DO2)",
+    "url_original": "https://www.in.gov.br/web/dou/-/portaria-n-1.333-de-30-de-dezembro-de-2026-753648019",
+    "status_curadoria": "Pendente"
+  },
+  {
+    "id": "dou-afb340fc61",
+    "data": "31/12/2026",
+    "categoria": "Histórias e Superação",
+    "titulo": "PORTARIA SFA-PB N° 135, DE 28 DE DEZEMBRO DE 2026",
+    "resumo": "Executiva (SE/MAPA) de 25 de abril de 2023, publicada no DOU de 26 de abril de 2023, resolve: Art 1º - CONCEDER ... Aposentadoria voluntária, ao servidor ANTONIO HYBERNON DA SILVA, SIAPE nº 18640, ocu",
+    "fonte": "Diário Oficial da União (DO2)",
+    "url_original": "https://www.in.gov.br/web/dou/-/portaria-sfa-pb-n-135-de-28-de-dezembro-de-2026-753650726",
+    "status_curadoria": "Pendente"
+  },
+  {
+    "id": "dou-e8c36ed1c0",
+    "data": "31/12/2026",
+    "categoria": "Histórias e Superação",
+    "titulo": "PORTARIA Nº 687, DE 28 DE DEZEMBRO DE 2026",
+    "resumo": "União n. 152, de 9 de agosto de 2016, e do que consta no Processo SEI n. 25351.910521/2022-31, resolve: Conceder ... aposentadoria voluntária ao servidor SEBASTIÃO ALVES PIAUILINO, matrícula SIAPE n. ",
+    "fonte": "Diário Oficial da União (DO2)",
+    "url_original": "https://www.in.gov.br/web/dou/-/portaria-n-687-de-28-de-dezembro-de-2026-753651037",
+    "status_curadoria": "Pendente"
+  },
+  {
+    "id": "dou-c88c9ea144",
+    "data": "31/12/2026",
+    "categoria": "Histórias e Superação",
+    "titulo": "PORTARIA Nº 1.692, DE 15 DE DEZEMBRO DE 2026",
+    "resumo": "por meio da Portaria n. 83/2025 - PRODEP e considerando o processo n. 23066.083061/2026-82, resolve: Conceder ... aposentadoria voluntária, com proventos integrais, a LUCIA DE ARAUJO COSTA BEISL NOBLA",
+    "fonte": "Diário Oficial da União (DO2)",
+    "url_original": "https://www.in.gov.br/web/dou/-/portaria-n-1.692-de-15-de-dezembro-de-2026-753652229",
+    "status_curadoria": "Pendente"
+  },
+  {
+    "id": "dou-79a7e1da6a",
+    "data": "31/12/2026",
+    "categoria": "Histórias e Superação",
+    "titulo": "Portaria de Pessoal MAPA nº 347, de 30 de DEZembro de 2026",
+    "resumo": "16 subsequente e tendo em vista o que consta do processo nº 21082.000415/2026-38, resolve: Art. 1º Conceder ... aposentadoria voluntária ao servidor KAZUIYUKI NAKAYAMA, matrícula SIAPE nº 1102313, ocu",
+    "fonte": "Diário Oficial da União (DO2)",
+    "url_original": "https://www.in.gov.br/web/dou/-/portaria-de-pessoal-mapa-n-347-de-30-de-dezembro-de-2026-753653021",
+    "status_curadoria": "Pendente"
+  },
+  {
+    "id": "dou-2633fbc9f8",
+    "data": "31/12/2026",
+    "categoria": "Carreira e Conquistas",
+    "titulo": "PORTARIA SGTES/MS Nº 424, DE 29 DE DEZEMBRO DE 2026",
+    "resumo": "PORTARIA SGTES/MS Nº 424, DE 29 DE DEZEMBRO DE 2026 Divulga a lista dos nomes e respectivos registros ... FELIPE PROENÇO DE OLIVEIRA ANEXO PROCESSO CPF NOME RMS UF MUNICÍPIO / DSEI Início das Atividad",
+    "fonte": "Diário Oficial da União (DO1)",
+    "url_original": "https://www.in.gov.br/web/dou/-/portaria-sgtes/ms-n-424-de-29-de-dezembro-de-2026-753670832",
+    "status_curadoria": "Pendente"
+  },
+  {
+    "id": "dou-3a7d3942c4",
+    "data": "31/12/2026",
+    "categoria": "Carreira e Conquistas",
+    "titulo": "RESOLUÇÃO CONDEL/SUDECO Nº 192, DE 9 de dezembro DE 2026",
+    "resumo": "previamente aprovadas pelo agente operador e pela SUDECO; VII - abrir contas vinculadas específicas em seu nome ... com informações detalhadas sobre os pagamentos realizados com indicação de valor, da",
+    "fonte": "Diário Oficial da União (DO1)",
+    "url_original": "https://www.in.gov.br/web/dou/-/resolucao-condel/sudeco-n-192-de-9-de-dezembro-de-2026-753671859",
+    "status_curadoria": "Pendente"
+  },
+  {
+    "id": "dou-931a656b6c",
+    "data": "31/12/2026",
+    "categoria": "Carreira e Conquistas",
+    "titulo": "DESPACHO DECISÓRIO Nº 431/2026/COGAB-PRES/GAB-PRES/PRES-FUNAI",
+    "resumo": "1970, com propriedades compradas por indígenas; 2) Pedra Redonda: povoado pequeno, que recebeu esse nome ... do Posto de Saúde da aldeia Kalankó, da escola Kalankó e do poró; 6) Gangorra: A região rec",
+    "fonte": "Diário Oficial da União (DO1)",
+    "url_original": "https://www.in.gov.br/web/dou/-/despacho-decisorio-n-431/2026/cogab-pres/gab-pres/pres-funai-753672300",
+    "status_curadoria": "Pendente"
+  },
+  {
+    "id": "dou-a52a0f085b",
+    "data": "31/12/2026",
+    "categoria": "Carreira e Conquistas",
+    "titulo": "PORTARIA Nº 3.985, DE 28 DE DEZEMBRO DE 2026",
+    "resumo": "LEONARDO, oficializar, em nome do Estado brasileiro, o pedido de desculpas pela perseguição sofrida no ... Declarar anistiado político ALBERTO LEMOS MOTA post mortem, filho de ANA TEODORA PINTO, ofici",
+    "fonte": "Diário Oficial da União (DO1)",
+    "url_original": "https://www.in.gov.br/web/dou/-/portaria-n-3.985-de-28-de-dezembro-de-2026-753672437",
+    "status_curadoria": "Pendente"
+  },
+  {
+    "id": "dou-e3d0181ea2",
+    "data": "31/12/2026",
+    "categoria": "Carreira e Conquistas",
+    "titulo": "PORTARIA SDA/MAPA Nº 1.734, DE 30 DE DEZEMBRO DE 2026",
+    "resumo": "Código da Vaga Nome Empresarial CNPJ Endereço CEP Cidade/UF TT101 CLINILAB LABORATORIO E CONSULTORIO DE DEFESA AGROPECUÁRIA, DO MINISTÉRIO DA AGRICULTURA E PECUÁRIA, no uso das atribuições que lhe con",
+    "fonte": "Diário Oficial da União (DO1)",
+    "url_original": "https://www.in.gov.br/web/dou/-/portaria-sda/mapa-n-1.734-de-30-de-dezembro-de-2026-753672465",
+    "status_curadoria": "Pendente"
+  },
+  {
+    "id": "dou-9db22ff191",
+    "data": "31/12/2026",
+    "categoria": "Carreira e Conquistas",
+    "titulo": "RESOLUÇÃO - CDR Nº 39, DE 29 DE DEZEMBRO DE 2026",
+    "resumo": "formalização do instrumento contratual: I- O Termo/Contrato de Cessão de Uso deverá ser formalizado em nomerando o contido no Decreto nº 12.171, de 09 de setembro de 2024, que aprovou a Estrutura Regi",
+    "fonte": "Diário Oficial da União (DO1)",
+    "url_original": "https://www.in.gov.br/web/dou/-/resolucao-cdr-n-39-de-29-de-dezembro-de-2026-753674504",
+    "status_curadoria": "Pendente"
+  },
+  {
+    "id": "dou-15811958f4",
+    "data": "31/12/2026",
+    "categoria": "Carreira e Conquistas",
+    "titulo": "Portaria ICMBio Nº 5.807, de 30 de dezembro de 2026",
+    "resumo": "- identificação da unidade demandante; II - identificação dos servidores participantes, por meio do nome 30 de dezembro de 2026 Dispõe sobre os procedimentos para concessão, comprovação e pagamento da",
+    "fonte": "Diário Oficial da União (DO1)",
+    "url_original": "https://www.in.gov.br/web/dou/-/portaria-icmbio-n-5.807-de-30-de-dezembro-de-2026-753675194",
+    "status_curadoria": "Pendente"
+  },
+  {
+    "id": "dou-b7a964df17",
+    "data": "31/12/2026",
+    "categoria": "Carreira e Conquistas",
+    "titulo": "RESOLUÇÃO CREDEN Nº 3, DE 30 DE DEZEMBRO DE 2026",
+    "resumo": "Comitê-Executivo da Creden serão lavrados em atas que informarão o local, a data da realização, os nomes ... Comitê-Executivo a convocação de reuniões extraordinárias; VII - informar à Secretaria-Exec",
+    "fonte": "Diário Oficial da União (DO1)",
+    "url_original": "https://www.in.gov.br/web/dou/-/resolucao-creden-n-3-de-30-de-dezembro-de-2026-753675909",
+    "status_curadoria": "Pendente"
+  },
+  {
+    "id": "dou-805c7334ef",
+    "data": "31/12/2026",
+    "categoria": "Carreira e Conquistas",
+    "titulo": "RESOLUÇÃO CREF14/GO Nº 166, de 30 de dezembro de 2026.",
+    "resumo": "__________________________ Registro CREF ______________ CPF/CNPJ ______________ Representante da PJ Nome ... GO Assinatura _______________________ Assinatura _______________________ 1ª testemunha 2ª t",
+    "fonte": "Diário Oficial da União (DO1)",
+    "url_original": "https://www.in.gov.br/web/dou/-/resolucao-cref14/go-n-166-de-30-de-dezembro-de-2026.-753676093",
+    "status_curadoria": "Pendente"
+  },
+  {
+    "id": "dou-1e220603e9",
+    "data": "31/12/2026",
+    "categoria": "Carreira e Conquistas",
+    "titulo": "PORTARIA MPA Nº 809, DE 23 DE DEZEMBRO DE 2026",
+    "resumo": "ATIVIDADE PESQUEIRA - RGP E DE LICENÇAS DE PESCADOR E PESCADORA PROFISSIONAL CANCELADAS A PEDIDO N° NOMEPORTARIA MPA Nº 809, DE 23 DE DEZEMBRO DE 2026 Cancela, a pedido, inscrições no Registro Geral d",
+    "fonte": "Diário Oficial da União (DO1)",
+    "url_original": "https://www.in.gov.br/web/dou/-/portaria-mpa-n-809-de-23-de-dezembro-de-2026-753676116",
+    "status_curadoria": "Pendente"
+  },
+  {
+    "id": "dou-8a3c48b999",
+    "data": "31/12/2026",
+    "categoria": "Carreira e Conquistas",
+    "titulo": "DESPACHO DECISÓRIO Nº 430/2026/COGAB-PRES/GAB-PRES/PRES-FUNAI",
+    "resumo": "acerca do processo demarcatório: uma da Federação da Agricultura e Pecuária do Amazonas (FAEA), em nome ... Nº DO LF NOME DO OCUPANTE CPF, RG ou CNPJ NOME DO IMÓVEL LOCALIDADE FONTE 1 Lf 02 José Soare",
+    "fonte": "Diário Oficial da União (DO1)",
+    "url_original": "https://www.in.gov.br/web/dou/-/despacho-decisorio-n-430/2026/cogab-pres/gab-pres/pres-funai-753676614",
+    "status_curadoria": "Pendente"
+  },
+  {
+    "id": "dou-70e19c6929",
+    "data": "31/12/2026",
+    "categoria": "Carreira e Conquistas",
+    "titulo": "PORTARIA GM/MMA Nº 1.872, DE 29 DE DEZEMBRO DE 2026",
+    "resumo": "MIGRATÓRIAS DE ANIMAIS SILVESTRES¹ COM REGISTRO NO BRASIL Nº Grupo taxonômico / Ordem Família Táxon Nome ... Nomes populares entre parênteses são traduções livres da língua inglesa. ¹A lista da Conven",
+    "fonte": "Diário Oficial da União (DO1)",
+    "url_original": "https://www.in.gov.br/web/dou/-/portaria-gm/mma-n-1.872-de-29-de-dezembro-de-2026-753676694",
+    "status_curadoria": "Pendente"
+  },
+  {
+    "id": "dou-a8047c9e59",
+    "data": "31/12/2026",
+    "categoria": "Carreira e Conquistas",
+    "titulo": "DECRETO Nº 13.225, DE 30 DE DEZEMBRO DE 2026",
+    "resumo": "entre o proponente e os demais parceiros da PDP; II - regularização do produto perante a Anvisa em nome ... ano, contado da assinatura do contrato de PDP, o registro do produto perante a Anvisa deverá",
+    "fonte": "Diário Oficial da União (DO1)",
+    "url_original": "https://www.in.gov.br/web/dou/-/decreto-n-13.225-de-30-de-dezembro-de-2026-753676802",
+    "status_curadoria": "Pendente"
+  },
+  {
+    "id": "dou-34f5fc2675",
+    "data": "31/12/2026",
+    "categoria": "Carreira e Conquistas",
+    "titulo": "PORTARIA SUSEP Nº 8.638, de 30 de dezembro de 2026",
+    "resumo": "22 da Instrução Normativa ME nº 2, de 22 de agosto de 2019: Área: Supervisão e Regulação de Mercados Nome ... THIAGO BERGMANN DE QUEIROZ AC ***.031.511-** 0912134 Área: Tecnologia da Informação e Ciên",
+    "fonte": "Diário Oficial da União (DO2_EXTRA_A)",
+    "url_original": "https://www.in.gov.br/web/dou/-/portaria-susep-n-8.638-de-30-de-dezembro-de-2026-753677757",
+    "status_curadoria": "Pendente"
+  },
+  {
+    "id": "dou-171baf0adf",
+    "data": "31/12/2026",
+    "categoria": "Carreira e Conquistas",
+    "titulo": "EDITAL AGU Nº 1 - PROCURADOR FEDERAL, DE 29 DE DEZEMBRO DE 2026",
+    "resumo": "eletrônico. 8.9 O candidato é responsável pela conferência de seus dados pessoais, em especial de seu nome ... correspondente, por exemplo, Controle de Divisão de Pessoas (CPD), a declaração deverá co",
+    "fonte": "Diário Oficial da União (DO3_EXTRA_A)",
+    "url_original": "https://www.in.gov.br/web/dou/-/edital-agu-n-1-procurador-federal-de-29-de-dezembro-de-2026-753677919",
+    "status_curadoria": "Pendente"
+  },
+  {
+    "id": "dou-3ea9ec4db6",
+    "data": "31/12/2026",
+    "categoria": "Carreira e Conquistas",
+    "titulo": "EDITAL AGU Nº 1 - PROCURADOR DO BANCO CENTRAL DO BRASIL, DE 29 DE dezembro DE 2026",
+    "resumo": "correspondente, por exemplo, Controle de Divisão de Pessoas (CPD), a declaração deverá conter o nome ... original ou imagem de cópia legível da publicação cadastrada no ISBN ou ISSN, a qual deverá con",
+    "fonte": "Diário Oficial da União (DO3_EXTRA_A)",
+    "url_original": "https://www.in.gov.br/web/dou/-/edital-agu-n-1-procurador-do-banco-central-do-brasil-de-29-de-dezembro-de-2026-753678058",
+    "status_curadoria": "Pendente"
+  },
+  {
+    "id": "dou-5e2c57424c",
+    "data": "31/12/2026",
+    "categoria": "Carreira e Conquistas",
+    "titulo": "EDITAL Nº 1 - AGU-ENAP, DE 29 DE DEZEMBRO DE 2026",
+    "resumo": "com a aplicação dos critérios de avaliação e seleção, autorizando expressamente a divulgação de seu nome ... deste edital, assinalar, no sistema eletrônico de inscrição, a opção correspondente à utili",
+    "fonte": "Diário Oficial da União (DO3_EXTRA_A)",
+    "url_original": "https://www.in.gov.br/web/dou/-/edital-n-1-agu-enap-de-29-de-dezembro-de-2026-753678139",
+    "status_curadoria": "Pendente"
+  },
+  {
+    "id": "dou-e2eb958272",
+    "data": "31/12/2026",
+    "categoria": "Carreira e Conquistas",
+    "titulo": "EDITAL csagu Nº 1 - ADVOGADO da união, DE 29 DE dezembro DE 2026",
+    "resumo": "eletrônico. 8.9 O candidato é responsável pela conferência de seus dados pessoais, em especial de seu nome ... correspondente, por exemplo, Controle de Divisão de Pessoas (CPD), a declaração deverá co",
+    "fonte": "Diário Oficial da União (DO3_EXTRA_A)",
+    "url_original": "https://www.in.gov.br/web/dou/-/edital-csagu-n-1-advogado-da-uniao-de-29-de-dezembro-de-2026-753678220",
+    "status_curadoria": "Pendente"
+  },
+  {
+    "id": "dou-4711647f87",
+    "data": "31/12/2026",
+    "categoria": "Carreira e Conquistas",
+    "titulo": "EDITAL csagu Nº 1 - PFN, DE 29 DE DEZEMBRO DE 2026",
+    "resumo": "correspondente, por exemplo, Controle de Divisão de Pessoas (CPD), a declaração deverá conter o nome ... domingos e feriados, observado o subitem 18.5 deste edital. 18.8 O candidato que desejar corrig",
+    "fonte": "Diário Oficial da União (DO3_EXTRA_A)",
+    "url_original": "https://www.in.gov.br/web/dou/-/edital-csagu-n-1-pfn-de-29-de-dezembro-de-2026-753678301",
+    "status_curadoria": "Pendente"
+  },
+  {
+    "id": "dou-5b32fb93a4",
+    "data": "31/12/2026",
+    "categoria": "Carreira e Conquistas",
+    "titulo": "EDITAL AGU/CSAGU Nº 1 - MATRIZ, DE 29 DE DEZEMBRO DE 2026",
+    "resumo": "com a aplicação dos critérios de avaliação e seleção, autorizando expressamente a divulgação de seu nome ... edital matriz, assinalar, no sistema eletrônico de inscrição, a opção correspondente à util",
+    "fonte": "Diário Oficial da União (DO3_EXTRA_A)",
+    "url_original": "https://www.in.gov.br/web/dou/-/edital-agu/csagu-n-1-matriz-de-29-de-dezembro-de-2026-753678324",
+    "status_curadoria": "Pendente"
+  },
+  {
+    "id": "dou-c823f623c6",
+    "data": "31/12/2026",
+    "categoria": "Jurídico e PAD",
+    "titulo": "Edital - DPU/GABDPGF DPGU - Nº 1, DE 30 DE dezembro DE 2026",
+    "resumo": "contrato de trabalho. 22.1 Modalidades: dispensa sem justa causa, dispensa por justa causa, pedido de demissão ... . 22.2 Justa causa: hipóteses, requisitos, efeitos e repercussões. 22.3 Dispensa cole",
+    "fonte": "Diário Oficial da União (DO3)",
+    "url_original": "https://www.in.gov.br/web/dou/-/edital-dpu/gabdpgf-dpgu-n-1-de-30-de-dezembro-de-2026-753620841",
+    "status_curadoria": "Pendente"
+  },
+  {
+    "id": "dou-b6367d21ee",
+    "data": "31/12/2026",
+    "categoria": "Carreira e Conquistas",
+    "titulo": "PORTARIA DAP Nº 2.387, de 10 de dezembro de 2026",
+    "resumo": "de 23/06/2020, e tendo em vista o que consta no processo nº 23065.032304/2026-24, resolve: Art. 1º Exonerar ... , a pedido, CRISTIANE LIMA DA SILVA , matrícula SIAPE nº 1160711, ocupante do cargo de A",
+    "fonte": "Diário Oficial da União (DO2)",
+    "url_original": "https://www.in.gov.br/web/dou/-/portaria-dap-n-2.387-de-10-de-dezembro-de-2026-753591884",
+    "status_curadoria": "Pendente"
+  },
+  {
+    "id": "dou-a7a4e94aff",
+    "data": "31/12/2026",
+    "categoria": "Carreira e Conquistas",
+    "titulo": "RETIFICAÇÃO",
+    "resumo": "243, de 28 de dezembro de 2026, Seção 2, página 23, referente à Portaria nº 975, Onde se lê: \"Art. 1º EXONERAR ... , a pedido, o servidor RONALDO DE TOLEDO, matrícula SIAPE 3067948, da função de Coord",
+    "fonte": "Diário Oficial da União (DO2)",
+    "url_original": "https://www.in.gov.br/web/dou/-/retificacao-753593382",
+    "status_curadoria": "Pendente"
+  },
+  {
+    "id": "dou-51f76987ee",
+    "data": "31/12/2026",
+    "categoria": "Carreira e Conquistas",
+    "titulo": "PORTARIA Nº 257, DE 30 DE DEZEMBRO DE 2026",
+    "resumo": "pela Portaria nº 455, de 22 de setembro de 2020, da Casa Civil da Presidência da República, resolve: EXONERAR ... ,a pedido MARIA LUIZA MARTINS DA SILVA do cargo de Assessor Técnico, CCE 2.10, da Coor",
+    "fonte": "Diário Oficial da União (DO2)",
+    "url_original": "https://www.in.gov.br/web/dou/-/portaria-n-257-de-30-de-dezembro-de-2026-753599099",
+    "status_curadoria": "Pendente"
+  },
+  {
+    "id": "dou-5b0804f340",
+    "data": "31/12/2026",
+    "categoria": "Carreira e Conquistas",
+    "titulo": "PORTARIA DE PESSOAL SECEX/MMA N° 1.161, DE 30 DE DEZEMBRO DE 2026",
+    "resumo": "União de 02 de abril de 2024, e considerando o que consta no processo nº 02000.004850/2024-98, resolve: Exonerar ... , a pedido, MAGDA FERNANDA DE SOUSA SILVA, CPF nº ***.561.071-**, do Cargo Comissio",
+    "fonte": "Diário Oficial da União (DO2)",
+    "url_original": "https://www.in.gov.br/web/dou/-/portaria-de-pessoal-secex/mma-n-1.161-de-30-de-dezembro-de-2026-753606369",
+    "status_curadoria": "Pendente"
+  },
+  {
+    "id": "dou-8f95b2f522",
+    "data": "31/12/2026",
+    "categoria": "Carreira e Conquistas",
+    "titulo": "PORTARIAS DE 30 DE DEZEMBRO DE 2026",
+    "resumo": "tendo em vista o disposto no art. 4º do Decreto nº 9.794, de 14 de maio de 2019, resolve: Nº 1.214 -EXONERAR ... , a pedido, MARIA CLARA OLIVEIRA RIBEIRO TRONCOSO do cargo de Diretora de Programa da S",
+    "fonte": "Diário Oficial da União (DO2)",
+    "url_original": "https://www.in.gov.br/web/dou/-/portarias-de-30-de-dezembro-de-2026-753609469",
+    "status_curadoria": "Pendente"
+  },
+  {
+    "id": "dou-76a61d1749",
+    "data": "31/12/2026",
+    "categoria": "Carreira e Conquistas",
+    "titulo": "PORTARIA Nº 3.709, DE 23 DE DEZEMBRO DE 2026",
+    "resumo": "janeiro de 2025, e tendo em vista o que consta no Processo nº 23088.032572/2026-88, resolve: Art. 1º Exonerar ... , a pedido, a partir de 31 de dezembro de 2026, a servidora SIMONE POLICENA ROSA, matr",
+    "fonte": "Diário Oficial da União (DO2)",
+    "url_original": "https://www.in.gov.br/web/dou/-/portaria-n-3.709-de-23-de-dezembro-de-2026-753615054",
+    "status_curadoria": "Pendente"
+  },
+  {
+    "id": "dou-ca67a23daa",
+    "data": "31/12/2026",
+    "categoria": "Carreira e Conquistas",
+    "titulo": "Portaria SEMF - SRSUL/INSS Nº 27, DE 29 DE dezembro DE 2026",
+    "resumo": "Classe S, Padrão V, ocupante da vaga nº 635187, do quadro permanente deste Instituto, em virtude de exoneração ... a pedido, com fundamento no inciso I do art. 33 e no art. 34, caput, ambos da Lei nº ",
+    "fonte": "Diário Oficial da União (DO2)",
+    "url_original": "https://www.in.gov.br/web/dou/-/portaria-semf-srsul/inss-n-27-de-29-de-dezembro-de-2026-753621685",
+    "status_curadoria": "Pendente"
+  },
+  {
+    "id": "dou-66d5e88826",
+    "data": "31/12/2026",
+    "categoria": "Carreira e Conquistas",
+    "titulo": "PORTARIAS DE PESSOAL FUNAI DE 30 DE DEZEMBRO DE 2026",
+    "resumo": "junho de 2026, publicada no Diário Oficial da União nº 120, de 30 de junho de 2026, resolve: Nº 1.946 - Exonerar ... , a pedido, a partir de 28 de dezembro de 2026, NADIR DA COSTA TAVARES, matrícula n",
+    "fonte": "Diário Oficial da União (DO2)",
+    "url_original": "https://www.in.gov.br/web/dou/-/portarias-de-pessoal-funai-de-30-de-dezembro-de-2026-753622001",
+    "status_curadoria": "Pendente"
+  },
+  {
+    "id": "dou-5b8cae2b7c",
+    "data": "31/12/2026",
+    "categoria": "Carreira e Conquistas",
+    "titulo": "PORTARIA Nº 2.677/UFCIRJ, DE 29 DE DEZEMBRO DE 2026",
+    "resumo": "no uso de suas atribuições, considerando o que consta no Processo nº 23063.007355/2026-38, resolve: Exonerar ... , a pedido, o servidor FREDERICO LUIS CABRAL, ocupante do cargo efetivo de Professor de",
+    "fonte": "Diário Oficial da União (DO2)",
+    "url_original": "https://www.in.gov.br/web/dou/-/portaria-n-2.677/ufcirj-de-29-de-dezembro-de-2026-753631561",
+    "status_curadoria": "Pendente"
+  },
+  {
+    "id": "dou-4dda9a21a4",
+    "data": "31/12/2026",
+    "categoria": "Carreira e Conquistas",
+    "titulo": "PORTARIA Nº 1.042, DE 30 DE DEZEMBRO DE 2026",
+    "resumo": "12.769, de 5 de dezembro de 2025, alterado pelo Decreto nº 13.124, de 21 de setembro de 2026, resolve: Exonerar ... , a pedido, THIAGO JOSÉ ALVES PINTO, matrícula Siape nº 3516250, do cargo de Chefe d",
+    "fonte": "Diário Oficial da União (DO2)",
+    "url_original": "https://www.in.gov.br/web/dou/-/portaria-n-1.042-de-30-de-dezembro-de-2026-753646727",
+    "status_curadoria": "Pendente"
+  },
+  {
+    "id": "dou-59f5617443",
+    "data": "31/12/2026",
+    "categoria": "Carreira e Conquistas",
+    "titulo": "PORTARIA Nº 61 - PTTC/EME, DE 29 DE DEZEMBRO DE 2026",
+    "resumo": "que lhe foi conferida pela Portaria nº 218-Comandante do Exército, de 20 de março de 2017, resolve: EXONERAR ... : A pedido, o Capitão da Reserva Remunerada, (Idt: 0367452331), FRANCISCO JOSÉ WIESIOLE",
+    "fonte": "Diário Oficial da União (DO2)",
+    "url_original": "https://www.in.gov.br/web/dou/-/portaria-n-61-pttc/eme-de-29-de-dezembro-de-2026-753648622",
+    "status_curadoria": "Pendente"
+  },
+  {
     "id": "dou-b794d5bf74",
     "data": "30/12/2026",
     "categoria": "Histórias e Superação",
